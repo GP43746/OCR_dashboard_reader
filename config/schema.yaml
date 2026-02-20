@@ -1,0 +1,16 @@
+fields:
+  - name: "MATERIAL'S"
+    type: number
+    min_length: 1
+    max_length: 6
+
+  - name: "MATEL MATERIAL'S"
+    type: free
+    
+
+  - name: "Total Machine Counter"
+    type: number
+    min_length: 1
+    max_length: 6
+
+default_type: free

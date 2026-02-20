@@ -1,0 +1,6 @@
+easyocr
+opencv-python
+numpy
+torch
+torchvision
+PyYAML
